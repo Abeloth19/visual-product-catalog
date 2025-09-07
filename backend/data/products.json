@@ -1,0 +1,122 @@
+[
+  {
+    "id": "nike-air-max-270",
+    "name": "Nike Air Max 270",
+    "description": "The Nike Air Max 270 delivers visible comfort and style. Featuring Nike's largest heel Air unit for all-day comfort and a sleek design that works with any outfit. Perfect for running, casual wear, and athletic activities.",
+    "price": 150.00,
+    "category": "footwear",
+    "brand": "Nike",
+    "rating": 4.5,
+    "features": ["Air Max cushioning", "Breathable mesh upper", "Durable rubber outsole", "Lightweight design", "All-day comfort"]
+  },
+  {
+    "id": "adidas-ultraboost-22",
+    "name": "Adidas Ultraboost 22",
+    "description": "Experience endless energy return with the Adidas Ultraboost 22. Featuring responsive BOOST midsole technology and Primeknit+ upper for adaptive support and comfort during your runs.",
+    "price": 180.00,
+    "category": "footwear",
+    "brand": "Adidas",
+    "rating": 4.7,
+    "features": ["BOOST midsole", "Primeknit+ upper", "Continental rubber outsole", "Energy return", "Adaptive fit"]
+  },
+  {
+    "id": "apple-iphone-15-pro",
+    "name": "Apple iPhone 15 Pro",
+    "description": "The most advanced iPhone ever. Features titanium design, A17 Pro chip, professional camera system with 5x telephoto, and Action Button. Built for durability and performance.",
+    "price": 999.00,
+    "category": "electronics",
+    "brand": "Apple",
+    "rating": 4.8,
+    "features": ["Titanium design", "A17 Pro chip", "48MP main camera", "5x telephoto", "Action Button", "USB-C"]
+  },
+  {
+    "id": "samsung-galaxy-s24-ultra",
+    "name": "Samsung Galaxy S24 Ultra",
+    "description": "Unleash your creativity with Galaxy S24 Ultra. Features 200MP camera, S Pen, and Galaxy AI for enhanced productivity. Built for professionals and content creators.",
+    "price": 1199.00,
+    "category": "electronics",
+    "brand": "Samsung",
+    "rating": 4.6,
+    "features": ["200MP camera", "S Pen included", "Galaxy AI", "200x Space Zoom", "Titanium frame", "S Pen"]
+  },
+  {
+    "id": "sony-wh-1000xm5",
+    "name": "Sony WH-1000XM5 Headphones",
+    "description": "Industry-leading noise canceling wireless headphones with exceptional sound quality, 30-hour battery life, and premium comfort for all-day listening.",
+    "price": 399.00,
+    "category": "electronics",
+    "brand": "Sony",
+    "rating": 4.4,
+    "features": ["Noise canceling", "30-hour battery", "Hi-Res audio", "Touch controls", "Quick attention mode"]
+  },
+  {
+    "id": "lululemon-align-tank",
+    "name": "Lululemon Align Tank",
+    "description": "Ultra-soft and lightweight tank top made with Nulu fabric. Perfect for yoga, pilates, and low-intensity workouts. Features a built-in shelf bra for support.",
+    "price": 68.00,
+    "category": "apparel",
+    "brand": "Lululemon",
+    "rating": 4.3,
+    "features": ["Nulu fabric", "Built-in bra", "Four-way stretch", "Sweat-wicking", "Lightweight"]
+  },
+  {
+    "id": "north-face-denali-jacket",
+    "name": "The North Face Denali Jacket",
+    "description": "Classic fleece jacket offering warmth and comfort. Made with recycled fleece and DWR finish for light moisture protection. Perfect for outdoor activities and casual wear.",
+    "price": 179.00,
+    "category": "apparel",
+    "brand": "The North Face",
+    "rating": 4.5,
+    "features": ["Recycled fleece", "DWR finish", "Zip-in compatibility", "Secure zip pockets", "Abrasion-resistant"]
+  },
+  {
+    "id": "patagonia-better-sweater",
+    "name": "Patagonia Better Sweater",
+    "description": "Cozy fleece sweater made from recycled polyester. Features a quarter-zip design and is Fair Trade Certified. Perfect for layering and everyday comfort.",
+    "price": 99.00,
+    "category": "apparel",
+    "brand": "Patagonia",
+    "rating": 4.6,
+    "features": ["Recycled polyester", "Fair Trade Certified", "Quarter-zip", "Soft fleece", "Sustainable"]
+  },
+  {
+    "id": "yeti-rambler-tumbler",
+    "name": "YETI Rambler 30oz Tumbler",
+    "description": "Stainless steel tumbler with double-wall vacuum insulation. Keeps drinks cold or hot for hours. Features MagSlider lid and is dishwasher safe.",
+    "price": 35.00,
+    "category": "accessories",
+    "brand": "YETI",
+    "rating": 4.7,
+    "features": ["Double-wall insulation", "MagSlider lid", "Dishwasher safe", "No sweat design", "Durable"]
+  },
+  {
+    "id": "allbirds-tree-runners",
+    "name": "Allbirds Tree Runners",
+    "description": "Lightweight running shoes made from eucalyptus tree fiber. Naturally breathable, moisture-wicking, and machine washable. Perfect for everyday wear.",
+    "price": 98.00,
+    "category": "footwear",
+    "brand": "Allbirds",
+    "rating": 4.2,
+    "features": ["Eucalyptus fiber", "Machine washable", "Moisture-wicking", "Lightweight", "Sustainable materials"]
+  },
+  {
+    "id": "dyson-v15-detect",
+    "name": "Dyson V15 Detect Vacuum",
+    "description": "Advanced cordless vacuum with laser dust detection and intelligent suction. Features up to 60 minutes of run time and converts to a handheld for versatile cleaning.",
+    "price": 649.00,
+    "category": "home",
+    "brand": "Dyson",
+    "rating": 4.4,
+    "features": ["Laser detection", "60min battery", "Converts to handheld", "HEPA filtration", "LCD screen"]
+  },
+  {
+    "id": "instant-pot-duo-plus",
+    "name": "Instant Pot Duo Plus 8Qt",
+    "description": "9-in-1 electric pressure cooker that replaces multiple kitchen appliances. Features smart programs, stainless steel inner pot, and safety features for worry-free cooking.",
+    "price": 119.00,
+    "category": "home",
+    "brand": "Instant Pot",
+    "rating": 4.6,
+    "features": ["9-in-1 functionality", "Smart programs", "Stainless steel pot", "Safety features", "8-quart capacity"]
+  }
+]
